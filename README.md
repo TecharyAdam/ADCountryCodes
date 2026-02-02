@@ -1,2 +1,2 @@
-# ADCountryCodes
-This is a JSON format of Country codes in Alpha 2.
+# GETRequests
+This is just a list of useful data.
